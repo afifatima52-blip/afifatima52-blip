@@ -1,101 +1,109 @@
-# 👋 Hi, I'm Afifa Fatima!
+# Hi, I'm Afifa Fatima! 💜
 
-### 🌱 Aspiring Data Scientist | Python | Data Analysis | Machine Learning
+### Data Science | Python | Machine Learning | Deep Learning
 
-Welcome to my GitHub profile! I'm passionate about Data Science and learning how to turn raw data into meaningful insights.
+Welcome to my GitHub profile!
 
-I'm continuously improving my skills through hands-on projects, coding practice, and learning new technologies.
+I'm a Data Science learner focused on building practical projects and applying Python, Machine Learning, and Deep Learning techniques to real-world datasets.
 
----
+I enjoy transforming raw data into meaningful insights through data analysis, visualization, and predictive modeling.
 
 ## 💻 Skills & Technologies
 
+**Programming & Data Handling**
 - Python
 - NumPy
 - Pandas
-- Data Cleaning
+- Data Cleaning & Preprocessing
+
+**Data Analysis & Visualization**
 - Exploratory Data Analysis (EDA)
-- Data Visualization
-- Matplotlib & Seaborn
+- Statistical Analysis
+- Matplotlib
+- Seaborn
 - Plotly
+
+**Machine Learning**
 - Scikit-learn
-- Machine Learning
+- Classification & Regression
+- K-Means Clustering
+- Model Evaluation
+- GridSearchCV & Hyperparameter Tuning
+- TF-IDF Feature Extraction
+
+**Deep Learning & NLP**
+- TensorFlow & Keras
+- Artificial Neural Networks
+- LSTM & Bidirectional LSTM
+- Natural Language Processing (NLP)
+- Text Classification
+
+**Tools & Development**
 - Jupyter Notebook
+- VS Code
+- Anaconda & Conda Environments
+- Streamlit
+- Git & GitHub
 
----
-
-## 📊 My Featured Projects
+## 📊 Featured Data Science Projects
 
 ### 1. 🎓 Students Marks Analysis
-
 My first Data Science project using Python, Pandas, NumPy, and Matplotlib to analyze students' academic performance.
 
-🔗 [View Project](https://github.com/afifatima52-blip/students-marks-analysis)
+[View Project](https://github.com/afifatima52-blip/students-marks-analysis)
 
 ### 2. 🎬 Netflix Data Visualization
-
 An exploratory data analysis project focused on Netflix Movies and TV Shows, including content trends, ratings, countries, and categories.
 
-🔗 [View Project](https://github.com/afifatima52-blip/netflix-data-visualization)
+[View Project](https://github.com/afifatima52-blip/netflix-data-visualization)
 
 ### 3. 🦠 COVID-19 Data Science Project
+A project involving data cleaning, exploratory analysis, visualizations, and Machine Learning using Python.
 
-A Data Science project involving data cleaning, exploratory analysis, interactive visualizations, and Machine Learning using Python.
+[View Project](https://github.com/afifatima52-blip/COVID-19-Data-Science-Project)
 
-🔗 [View Project](https://github.com/afifatima52-blip/COVID-19-Data-Science-Project)
+### 4. 🛒 Retail Sales Analysis & Prediction
+An end-to-end project involving retail data analysis, visualization, feature engineering, and sales prediction using Machine Learning.
 
----
+[View Project](https://github.com/afifatima52-blip/Retail-Sales-Analysis-and-Prediction)
 
-## 📊 My Data Analytics Projects
+### 5. 🌍 TruthLens — Global Information Intelligence
+A multilingual claim classification project combining Natural Language Processing, Machine Learning, and Deep Learning. Includes experimental text classification models and an interactive Streamlit dashboard.
 
-### 🛒 Retail Sales Analysis and Prediction
+[View Project](https://github.com/afifatima52-blip/TruthLens)
 
-An end-to-end Data Analytics and Machine Learning project
-focused on analyzing retail sales data and predicting sales.
+## 🎓 Learning & Development
 
-**Project Repository:**
-[View Retail Sales Analysis and Prediction](https://github.com/afifatima52-blip/Retail-Sales-Analysis-and-Prediction)
-
-**Project Report:**
-[View PDF Report](https://github.com/afifatima52-blip/Retail-Sales-Analysis-and-Prediction/blob/main/Reports/Retail_Sales_Analysis_Report.pdf)
-## 📚 Currently Learning
-
-- Advanced Python for Data Science
-- Machine Learning
-- Data Preprocessing
-- Model Evaluation
-- Hyperparameter Tuning
-- Deep Learning Fundamentals
-
----
+- Completed **Python Ka Chilla for Data Science** by Codanics.
+- Practiced Python programming and data analysis.
+- Built Machine Learning and Deep Learning models.
+- Developed hands-on Data Science projects.
+- Created interactive dashboards using Streamlit.
 
 ## 🎯 My Goals
 
-- Become a skilled Data Scientist.
-- Build real-world Data Science projects.
-- Improve my Machine Learning skills.
-- Contribute to meaningful projects.
-- Start my professional career in Data Science.
-
----
+- Strengthen my Data Science knowledge.
+- Build more practical Machine Learning projects.
+- Improve my problem-solving and coding skills.
+- Explore advanced Data Science techniques.
+- Contribute to meaningful technology projects.
 
 ## 🌸 A Little About Me
 
-- 💡 I love learning new technologies.
-- 📊 I enjoy exploring and visualizing data.
+- 💡 I enjoy learning new technologies.
+- 📊 I love exploring and visualizing data.
 - 🐍 Python is my favorite programming language.
-- 🚀 Every project is a new learning opportunity.
-
----
+- 🚀 I believe in learning through practical projects.
 
 ## 🤝 Connect With Me
 
-🔗 [GitHub Profile](https://github.com/afifatima52-blip)
+- [GitHub Profile](https://github.com/afifatima52-blip)
+- [LinkedIn Profile](https://www.linkedin.com/in/afifa-fatima-389b61449/)
 
 ---
 
 ⭐ Thanks for visiting my profile!
 
-**Keep Learning • Keep Building • Keep Growing** 💜
+**Keep Learning • Keep Building • Keep Growing 💜**
 
 
