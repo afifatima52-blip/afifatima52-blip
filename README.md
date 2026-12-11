@@ -1,12 +1,16 @@
 # Hi, I'm Afifa Fatima! 💜
 
-### Data Science | Python | Machine Learning | Deep Learning
+### Aspiring Data Scientist | Python | Machine Learning | Deep Learning | AI
 
 Welcome to my GitHub profile!
 
-I'm a Data Science learner focused on building practical projects and applying Python, Machine Learning, and Deep Learning techniques to real-world datasets.
+I'm a Data Science learner passionate about transforming raw data into meaningful insights and building practical solutions using Python, Machine Learning, and Artificial Intelligence.
 
-I enjoy transforming raw data into meaningful insights through data analysis, visualization, and predictive modeling.
+I enjoy exploring datasets, developing predictive models, experimenting with NLP and Deep Learning, and building interactive applications.
+
+My journey is driven by continuous learning, hands-on projects, and a strong interest in solving real-world problems through data and technology.
+
+---
 
 ## 💻 Skills & Technologies
 
@@ -43,62 +47,104 @@ I enjoy transforming raw data into meaningful insights through data analysis, vi
 - VS Code
 - Anaconda & Conda Environments
 - Streamlit
+- FastAPI
+- React & TypeScript
 - Git & GitHub
 
-## 📊 Featured Data Science Projects
+---
 
-### 1. 🎓 Students Marks Analysis
-My first Data Science project using Python, Pandas, NumPy, and Matplotlib to analyze students' academic performance.
+## 📊 Featured Data Science & AI Projects
 
-[View Project](https://github.com/afifatima52-blip/students-marks-analysis)
+### 1. 🚀 ORION AI — Intelligent Enterprise Data Science & AI Platform
 
-### 2. 🎬 Netflix Data Visualization
-An exploratory data analysis project focused on Netflix Movies and TV Shows, including content trends, ratings, countries, and categories.
+An evolving Data Science and AI platform concept designed to bring data management, exploratory data analysis, and future AI/ML capabilities together.
 
-[View Project](https://github.com/afifatima52-blip/netflix-data-visualization)
+**Current Demo Features:**
+- CSV Dataset Upload & Preview
+- Exploratory Data Analysis
+- Dataset Statistics
+- Missing Values Analysis
+- Correlation Analysis
+- Interactive Streamlit Dashboard
 
-### 3. 🦠 COVID-19 Data Science Project
-A project involving data cleaning, exploratory analysis, visualizations, and Machine Learning using Python.
+**Technologies:** Python, Streamlit, FastAPI, Pandas, Scikit-learn, React, TypeScript.
 
-[View Project](https://github.com/afifatima52-blip/COVID-19-Data-Science-Project)
+🌐 **[Live Demo](https://orion-ai-ndgdy6g8trmwhopt88ffb3.streamlit.app/)**
 
-### 4. 🛒 Retail Sales Analysis & Prediction
+📂 **[GitHub Repository](https://github.com/afifatima52-blip/ORION-AI)**
+
+*Note: The current public version is a demonstration. Backend integration and additional advanced features are still under development.*
+
+### 2. 🌍 TruthLens — Global Information Intelligence
+
+A multilingual claim classification project combining Natural Language Processing and Machine Learning, with experimental text classification models and an interactive Streamlit dashboard.
+
+**Technologies:** Python, Pandas, Scikit-learn, NLP, TF-IDF, LinearSVC, Streamlit.
+
+### 3. 🛒 Retail Sales Analysis & Prediction
+
 An end-to-end project involving retail data analysis, visualization, feature engineering, and sales prediction using Machine Learning.
 
-[View Project](https://github.com/afifatima52-blip/Retail-Sales-Analysis-and-Prediction)
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn.
 
-### 5. 🌍 TruthLens — Global Information Intelligence
-A multilingual claim classification project combining Natural Language Processing, Machine Learning, and Deep Learning. Includes experimental text classification models and an interactive Streamlit dashboard.
+### 4. 🦠 COVID-19 Data Science Project
 
-[View Project](https://github.com/afifatima52-blip/TruthLens)
+A project involving data cleaning, exploratory analysis, data visualization, and Machine Learning using Python.
+
+### 5. 🎬 Netflix Data Visualization
+
+An exploratory data analysis project focused on Netflix Movies and TV Shows, including content trends, ratings, countries, and categories.
+
+**Technologies:** Python, Pandas, Seaborn, Matplotlib.
+
+### 6. 🎓 Students Marks Analysis
+
+My first Data Science project using Python, Pandas, NumPy, and Matplotlib to analyze students' academic performance.
+
+---
 
 ## 🎓 Learning & Development
 
 - Completed **Python Ka Chilla for Data Science** by Codanics.
 - Practiced Python programming and data analysis.
-- Built Machine Learning and Deep Learning models.
-- Developed hands-on Data Science projects.
-- Created interactive dashboards using Streamlit.
+- Built practical Machine Learning and Deep Learning models.
+- Worked on Natural Language Processing and text classification.
+- Developed interactive dashboards using Streamlit.
+- Explored application development using FastAPI and React.
+- Continuously improving my problem-solving and programming skills.
+
+---
 
 ## 🎯 My Goals
 
-- Strengthen my Data Science knowledge.
-- Build more practical Machine Learning projects.
-- Improve my problem-solving and coding skills.
-- Explore advanced Data Science techniques.
-- Contribute to meaningful technology projects.
+- Strengthen my knowledge of Data Science and Artificial Intelligence.
+- Build practical and meaningful Machine Learning projects.
+- Explore advanced Deep Learning and NLP techniques.
+- Develop AI-powered applications and predictive models.
+- Grow as a Data Scientist and contribute to meaningful technology projects.
+
+---
 
 ## 🌸 A Little About Me
 
-- 💡 I enjoy learning new technologies.
-- 📊 I love exploring and visualizing data.
-- 🐍 Python is my favorite programming language.
-- 🚀 I believe in learning through practical projects.
+💡 I enjoy learning new technologies.
+
+📊 I love exploring and visualizing data.
+
+🐍 Python is my favorite programming language.
+
+🤖 I'm interested in Artificial Intelligence and Machine Learning.
+
+🚀 I believe in learning through practical projects.
+
+🌱 Every project is an opportunity to learn something new.
+
+---
 
 ## 🤝 Connect With Me
 
-- [GitHub Profile](https://github.com/afifatima52-blip)
-- [LinkedIn Profile](https://www.linkedin.com/in/afifa-fatima-389b61449/)
+- **GitHub:** [@afifatima52-blip](https://github.com/afifatima52-blip)
+- **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/)
 
 ---
 
